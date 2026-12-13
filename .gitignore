@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Data (too large for Git; README explains how to download it)
+data/
+
+# Trained model files (usually too large; GitHub blocks files over 100 MB)
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
